@@ -1,10 +1,5 @@
 {
-  "spans": {
-    "rpc.call.client": [
-      "error.type",
-      "rpc.system.name"
-    ]
-  },
+  "spans": {},
   "events": {},
   "metrics": {},
   "entities": {

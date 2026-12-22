@@ -1,14 +1,5 @@
 {
-  "spans": {
-    "rpc.call.client": [
-      "network.peer.address",
-      "network.peer.port",
-      "rpc.method",
-      "rpc.system.name",
-      "server.address",
-      "server.port"
-    ]
-  },
+  "spans": {},
   "events": {},
   "metrics": {
     "rpc.client.call.duration": [
